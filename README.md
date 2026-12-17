@@ -259,6 +259,11 @@ oder gar nicht. Für einen festen Takt muss ein externer Zeitgeber den Workflow 
 Über *Actions → Update Parkhaus data → Run workflow* geht es auch von Hand. Liefert der Feed keine einzige aktuelle
 Meldung mehr, schlägt der Lauf fehl.
 
+## Mitmachen
+
+Fehler gefunden oder eine Idee? Siehe [CONTRIBUTING.md](CONTRIBUTING.md). Hilfe steht in [SUPPORT.md](SUPPORT.md),
+Änderungen im [CHANGELOG.md](CHANGELOG.md).
+
 ## Quellen und Lizenz
 
 * **Belegung:** [Parkplätze Köln](https://www.mobilitaetsdaten.nrw/api/ckan/dataset/parkplaetze-koeln/resource/efe66a57-030d-4c6d-8c81-a8920d1d93fb),
