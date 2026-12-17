@@ -1,0 +1,272 @@
+# Parkhaus-Belegung · Köln
+
+<!-- generated:lastrun -->
+<p align="center"><img src="https://img.shields.io/badge/Stand-17.%20Dezember%202026%2C%2020%3A23%20Uhr-E2001A?style=for-the-badge&labelColor=111111" alt="Stand: 17. Dezember 2026, 20:23 Uhr"> <img src="https://img.shields.io/badge/Innenstadt%20belegt-68%20%25-333333?style=for-the-badge&labelColor=111111" alt="Innenstadt belegt: 68 %"> <img src="https://img.shields.io/badge/Freie%20Pl%C3%A4tze-2.474-333333?style=for-the-badge&labelColor=111111" alt="Freie Plätze: 2.474"></p>
+<!-- /generated:lastrun -->
+
+Ein offenes Datenprodukt zu den **Parkhäusern in Köln**. Das Parkleitsystem zeigt, wie viele Plätze *jetzt*
+frei sind. Danach ist der Wert weg. Diese Pipeline schreibt ihn alle zehn Minuten mit und erzeugt diese
+Seite neu.
+
+* **Wo noch Platz ist:** freie Plätze und Auslastung je Parkhaus, als Karte und Tabelle.
+* **Wann es voll wird:** Auslastung je Stunde, Wochentag und Parkhaus.
+* **Was Ereignisse ausmachen:** Weihnachtsmarkt, Karneval, Messe und Arena gegen normale Tage.
+* **Offene Historie:** alle Messwerte als CSV in [`data/`](data), frei weiterverwendbar.
+
+<p align="center"><a href="https://to.messeb.com/contact"><img src="https://img.shields.io/badge/-messingfeld-0A66C2?style=flat-square&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2EyLjA2MiAyLjA2MiAwIDEgMSAwLTQuMTI1IDIuMDYyIDIuMDYyIDAgMCAxIDAgNC4xMjV6TTcuMTE5IDIwLjQ1MkgzLjU1NVY5aDMuNTY0djExLjQ1MnpNMjIuMjI1IDBIMS43NzFDLjc5MiAwIDAgLjc3NCAwIDEuNzI5djIwLjU0MkMwIDIzLjIyNy43OTIgMjQgMS43NzEgMjRoMjAuNDUxQzIzLjIgMjQgMjQgMjMuMjI3IDI0IDIyLjI3MVYxLjcyOUMyNCAuNzc0IDIzLjIgMCAyMi4yMjIgMGguMDAzeiIvPjwvc3ZnPg==" alt="LinkedIn: messingfeld"></a></p>
+
+## Auf einen Blick
+
+<p align="center">
+  <img src="docs/images/auf-einen-blick.svg" width="800"
+       alt="Übersichtskarte: Auslastung der Innenstadt-Parkhäuser, freie Plätze, Zahl der vollen Parkhäuser und Zahl der Parkhäuser mit brauchbarer Meldung">
+</p>
+
+<details>
+<summary>Alle Kennzahlen als Tabelle</summary>
+
+<!-- generated:kennzahlen -->
+| Kennzahl | Wert |
+| :--- | ---: |
+| Auslastung Innenstadt | 68 % |
+| Freie Plätze Innenstadt | 2.474 von 7.622 |
+| Volle Parkhäuser Innenstadt (unter 5 % frei) | 1 von 21 |
+| Parkhäuser und Parkplätze im Feed | 41 |
+| … davon mit brauchbarer Meldung | 26 |
+| … davon geschlossen | 7 |
+| … davon veraltete Meldung | 2 |
+| … davon melden leer (mindestens 98 % frei) | 5 |
+| … davon ohne Daten | 1 |
+| … davon Zähler hängt seit mindestens 24 Stunden | 0 |
+| Abrufe seit Beginn (17. Dezember 2026) | 1 |
+<!-- /generated:kennzahlen -->
+
+</details>
+
+## Wo ist noch Platz?
+
+<p align="center">
+  <img src="docs/images/karte.svg" width="800"
+       alt="Karte der Kölner Innenstadt mit nummerierten Parkhäusern, eingefärbt von Dunkelgrau (leer) bis Rot (voll), daneben freie Plätze und Auslastung je Parkhaus">
+</p>
+
+<details>
+<summary>Alle Parkhäuser und Parkplätze als Tabelle, auch Arena, Deutz und Stadion</summary>
+
+<!-- generated:parkhaeuser -->
+| Parkhaus | Stadtteil | frei | Plätze | belegt | Tendenz | Hinweis |
+| :--- | :--- | ---: | ---: | ---: | :--- | :--- |
+| LANXESS arena P1 | Deutz | 0 | 1.700 | 100 % | gleich | **voll** |
+| LANXESS arena P3 | Deutz | 0 | 550 | 100 % | gleich | **voll** |
+| LANXESS arena P4 | Deutz | 0 | 309 | 100 % | gleich | **voll** |
+| Ring Karree | Altstadt/Nord | 0 | 400 | 100 % | voller | **voll** |
+| LANXESS arena P2 | Deutz | 8 | 140 | 94 % | gleich |  |
+| Am Friesenplatz (Alte Wallgasse) | Altstadt/Nord | 21 | 260 | 92 % | gleich |  |
+| Am Dom | Altstadt/Nord | 19 | 220 | 91 % | gleich |  |
+| An Farina | Altstadt/Nord | 14 | 160 | 91 % | gleich |  |
+| Rudolfplatz | Neustadt/Süd | 41 | 405 | 90 % | gleich |  |
+| Bazaar de Cologne | Altstadt/Nord | 27 | 254 | 89 % | voller |  |
+| Philharmonie | Altstadt/Nord | 35 | 279 | 87 % | leerer |  |
+| Maritim | Altstadt/Nord | 79 | 600 | 87 % | gleich |  |
+| Kaiser-Wilhelm-Ring | Neustadt/Nord | 60 | 430 | 86 % | gleich |  |
+| REWE | Altstadt/Nord | 38 | 213 | 82 % | gleich |  |
+| Maastrichter Straße | Neustadt/Nord | 129 | 680 | 81 % | gleich |  |
+| Lungengasse | Altstadt/Süd | 91 | 250 | 64 % | gleich |  |
+| Groß Sankt Martin | Altstadt/Nord | 31 | 76 | 59 % | gleich |  |
+| Brückenstraße | Altstadt/Nord | 302 | 720 | 58 % | leerer |  |
+| Am Neumarkt | Altstadt/Süd | 84 | 200 | 58 % | gleich |  |
+| Köln Arcaden | Kalk | 882 | 1.810 | 51 % | gleich |  |
+| Quincy | Altstadt/Nord | 264 | 526 | 50 % | gleich |  |
+| Theater | Altstadt/Nord | 164 | 325 | 50 % | gleich |  |
+| Wolfsstraße | Altstadt/Nord | 245 | 465 | 47 % | leerer |  |
+| Schildergasse | Altstadt/Nord | 247 | 362 | 32 % | – |  |
+| Opern Passagen | Altstadt/Nord | 359 | 497 | 28 % | – |  |
+| Am Gürzenich | Altstadt/Nord | 224 | 300 | 25 % | – |  |
+| Altstadt-Nord/Hbf | Altstadt/Nord | – | 550 | – | – | Meldung veraltet |
+| Galeria Karstadt Kaufhof | Altstadt/Nord | – | 1.260 | – | – | meldet leer |
+| Hauptbahnhof | Altstadt/Nord | – | – | – | – | keine Daten |
+| Heumarkt | Altstadt/Nord | – | 391 | – | – | meldet leer |
+| Im Klapperhof | Altstadt/Nord | – | 470 | – | – | meldet leer |
+| Karstadt | Altstadt/Nord | – | 442 | – | – | meldet leer |
+| Mediapark | Neustadt/Nord | – | 430 | – | – | Meldung veraltet |
+| Stadion Nord P1 | Müngersdorf | – | 450 | – | – | geschlossen |
+| Stadion Nord P3 | Müngersdorf | – | 1.000 | – | – | geschlossen |
+| Stadion Nord P4 | Müngersdorf | – | 400 | – | – | geschlossen |
+| Stadion Süd P6 | Junkersdorf | – | 1.000 | – | – | geschlossen |
+| Stadion Süd P7 | Junkersdorf | – | 950 | – | – | geschlossen |
+| Stadion Süd P8 Ost | Junkersdorf | – | 40 | – | – | geschlossen |
+| Stadion Süd P8 West | Junkersdorf | – | 600 | – | – | geschlossen |
+| Stadtmitte | Altstadt/Süd | – | 339 | – | – | meldet leer |
+<!-- /generated:parkhaeuser -->
+
+</details>
+
+## Wann wird es voll?
+
+<p align="center">
+  <img src="docs/images/stunden.svg" width="800"
+       alt="Zwei Balkendiagramme auf einer gemeinsamen Stundenachse: Auslastung und Zahl der vollen Parkhäuser je Stunde heute, mit dem Durchschnitt der Vortage als helle Marke">
+</p>
+
+<details>
+<summary>Tabelle: Auslastung und volle Parkhäuser je Stunde</summary>
+
+<!-- generated:stunden -->
+| Stunde | belegt heute | belegt Vortage (0) | volle Parkhäuser heute | volle Parkhäuser Vortage |
+| :--- | ---: | ---: | ---: | ---: |
+| 00–01 Uhr | – | – | – | – |
+| 01–02 Uhr | – | – | – | – |
+| 02–03 Uhr | – | – | – | – |
+| 03–04 Uhr | – | – | – | – |
+| 04–05 Uhr | – | – | – | – |
+| 05–06 Uhr | – | – | – | – |
+| 06–07 Uhr | – | – | – | – |
+| 07–08 Uhr | – | – | – | – |
+| 08–09 Uhr | – | – | – | – |
+| 09–10 Uhr | – | – | – | – |
+| 10–11 Uhr | – | – | – | – |
+| 11–12 Uhr | – | – | – | – |
+| 12–13 Uhr | – | – | – | – |
+| 13–14 Uhr | – | – | – | – |
+| 14–15 Uhr | – | – | – | – |
+| 15–16 Uhr | – | – | – | – |
+| 16–17 Uhr | – | – | – | – |
+| 17–18 Uhr | – | – | – | – |
+| 18–19 Uhr | – | – | – | – |
+| 19–20 Uhr | – | – | – | – |
+| 20–21 Uhr | 68 % | – | 1,0 | – |
+| 21–22 Uhr | – | – | – | – |
+| 22–23 Uhr | – | – | – | – |
+| 23–24 Uhr | – | – | – | – |
+<!-- /generated:stunden -->
+
+</details>
+
+<p align="center">
+  <img src="docs/images/woche.svg" width="800"
+       alt="Heatmap der durchschnittlichen Auslastung je Wochentag und Stunde für die Innenstadt">
+</p>
+
+<p align="center">
+  <img src="docs/images/woche-je-parkhaus.svg" width="800"
+       alt="Kleine Heatmaps der durchschnittlichen Auslastung je Wochentag und Stunde, eine je Parkhaus">
+</p>
+
+### Ab wann ist welches Parkhaus voll?
+
+Voll heißt: weniger als 5 % der Plätze sind frei. „3 von 4, ab 13:20“ heißt: an drei von vier gemessenen
+Tagen voll, im Median zum ersten Mal um 13:20 Uhr. Gezählt wird ab 6 Uhr.
+
+<!-- generated:vollab -->
+| Parkhaus | heute voll ab | Mo–Fr voll | Samstag voll | Sonntag voll |
+| :--- | ---: | ---: | ---: | ---: |
+| LANXESS arena P1 | 20:23 | – | – | – |
+| LANXESS arena P3 | 20:23 | – | – | – |
+| LANXESS arena P4 | 20:23 | – | – | – |
+| Ring Karree | 20:23 | – | – | – |
+<!-- /generated:vollab -->
+
+## Was machen Ereignisse aus?
+
+<p align="center">
+  <img src="docs/images/ereignis.svg" width="800"
+       alt="Liniendiagramm: Auslastung je Stunde an Tagen mit einem Ereignis wie dem Weihnachtsmarkt gegen gleiche Wochentage ohne dieses Ereignis">
+</p>
+
+Die Termine kommen aus dem Verkehrskalender der Stadt. Verglichen wird die höchste Auslastung eines Tages
+mit den gleichen Wochentagen ohne das Ereignis. Bei Arena und Messe zählen die Parkhäuser in Deutz, beim
+Stadion dessen Parkplätze, sonst die Innenstadt.
+
+<!-- generated:ereignisse -->
+| Ereignis | Tage | Ø Tagesspitze | Vergleichstage | Ø Tagesspitze ohne | Unterschied |
+| :--- | ---: | ---: | ---: | ---: | ---: |
+| LANXESS arena | 0 | – | 0 | – | – |
+| RheinEnergieSTADION | 0 | – | 0 | – | – |
+| Laufveranstaltung | 0 | – | 0 | – | – |
+| Event | 0 | – | 0 | – | – |
+| Weihnachtsmarkt | 0 | – | 0 | – | – |
+<!-- /generated:ereignisse -->
+
+<details>
+<summary>Laufende und nächste Termine</summary>
+
+<!-- generated:termine -->
+| Wann | Art | Eintrag im Verkehrskalender |
+| :--- | :--- | :--- |
+| 26.11. bis 23.12. | Weihnachtsmarkt | Verkehrseinschränkungen in der Adventszeit |
+| Fr 18.12., 17:30–19:30 Uhr | LANXESS arena | LANXESS arena (Deutz) |
+| Sa 19.12., 17:00–18:30 Uhr | LANXESS arena | LANXESS arena (Deutz) |
+| So 20.12., 12:30–14:00 Uhr | LANXESS arena | LANXESS Arena (Deutz) |
+| Di 22.12., 16:00–18:00 Uhr | RheinEnergieSTADION | Loss mer Weihnachtsleeder singe |
+| Mi 23.12., 16:00–18:00 Uhr | RheinEnergieSTADION | RheinEnergieSTADION - Loss mer Weihnachtsleeder singe |
+| 31.12. bis 1.1. | Event | Silvester auf den Rheinbrücken und in der Innenstadt |
+| 9.7. bis 10.7. | Laufveranstaltung | Altstadtlauf |
+<!-- /generated:termine -->
+
+</details>
+
+## Verlauf
+
+<p align="center">
+  <img src="docs/images/verlauf.svg" width="800"
+       alt="Balkendiagramm: höchste Auslastung der Innenstadt-Parkhäuser je Tag">
+</p>
+
+<!-- generated:verlauf -->
+| Tag | Ø belegt | Spitze | vollste Stunde | volle Parkhäuser (max.) | Abrufe |
+| :--- | ---: | ---: | ---: | ---: | ---: |
+| Do 17.12. | 68 % | 68 % | 20–21 Uhr | 1 | 1 |
+<!-- /generated:verlauf -->
+
+## So entstehen die Zahlen
+
+* **Auslastung** ist der Anteil belegter Plätze: 1 − frei ÷ Plätze. Mehrere Parkhäuser zusammen zählen nach Größe.
+* Die Gesamtzahlen gelten für die **Innenstadt**. Arena, Deutz und Stadion stehen nur in den Einzelwerten, weil sie
+  bei Veranstaltungen sprunghaft voll laufen.
+* Nicht jede Meldung stimmt. Aus der Statistik fallen Parkhäuser, die **geschlossen** sind, deren Meldung
+  **älter als 60 Minuten** ist, die **mindestens 98 % freie Plätze** melden oder deren Zahl sich **24 Stunden lang nicht ändert**.
+  In den Rohdaten bleiben alle Werte erhalten.
+* „Ø Vortage“ ist der Durchschnitt der letzten 28 Tage ohne heute.
+* Tage und Stunden zählen in **Berliner Zeit**.
+
+> [!NOTE]
+> Der bekannte Datensatz [Parkhausbelegung](https://offenedaten-koeln.de/dataset/parkhausbelegung) auf
+> offenedaten-koeln.de ist **seit dem 18. März 2024 eingefroren** (Stand der Prüfung: 17. Dezember 2026). Er antwortet
+> weiter, liefert aber immer dieselben Zahlen. Dieses Projekt nutzt deshalb den Export über mobilitaetsdaten.nrw.
+
+Mehr dazu in [docs/methodik.md](docs/methodik.md), die Datenablage steht in [docs/daten.md](docs/daten.md).
+
+## Selbst ausführen
+
+Voraussetzung ist [uv](https://docs.astral.sh/uv/).
+
+```sh
+make setup     # Abhängigkeiten installieren (uv sync)
+make collect   # einen Abruf machen und die Historie fortschreiben
+make report    # Statistiken, Grafiken und diese README neu erzeugen
+make update    # beides (wie die Pipeline)
+make watch     # alle 10 Minuten abrufen, bis Strg+C
+make health    # prüfen, ob der Feed aktuelle Werte liefert
+make test      # Tests
+make geo       # Stadtteil-Grenzen neu vom Geoportal Köln laden
+```
+
+## Automatisierung
+
+[`.github/workflows/collect.yml`](.github/workflows/collect.yml) ist alle zehn Minuten geplant: Feed abrufen,
+Historie fortschreiben, Grafiken und README neu erzeugen, committen. GitHub startet geplante Läufe oft verspätet
+oder gar nicht. Für einen festen Takt muss ein externer Zeitgeber den Workflow über die GitHub-API starten.
+Über *Actions → Update Parkhaus data → Run workflow* geht es auch von Hand. Liefert der Feed keine einzige aktuelle
+Meldung mehr, schlägt der Lauf fehl.
+
+## Quellen und Lizenz
+
+* **Belegung:** [Parkplätze Köln](https://www.mobilitaetsdaten.nrw/api/ckan/dataset/parkplaetze-koeln/resource/efe66a57-030d-4c6d-8c81-a8920d1d93fb),
+  Parkleitsystem der Stadt Köln über mobilitaetsdaten.nrw,
+  [Datenlizenz Deutschland – Zero – Version 2.0](https://www.govdata.de/dl-de/zero-2-0).
+* **Ereignisse und Stadtteile:** [Geoportal der Stadt Köln](https://geoportal.stadt-koeln.de/), Dienste
+  *verkehr/verkehrskalender* und *Basiskarten/kgg*.
+* **Code:** MIT-Lizenz, siehe [LICENSE](LICENSE).
+
+Dieses Projekt ist privat und steht in keiner Verbindung zur Stadt Köln, zu mobilitaetsdaten.nrw oder zu den
+Betreibern der Parkhäuser.

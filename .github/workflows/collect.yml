@@ -1,0 +1,86 @@
+# Liest alle zehn Minuten die Parkhausbelegung, schreibt die Historie fort, erzeugt Statistiken,
+# Grafiken und README neu und committet alles direkt nach main (kein Pull Request).
+#
+# Von Hand: Actions -> "Update Parkhaus data" -> Run workflow.
+name: Update Parkhaus data
+
+on:
+  # GitHub startet geplante Läufe oft verspätet oder lässt sie aus. Für einen festen Takt kann ein externer
+  # Zeitgeber workflow_dispatch über die GitHub-API auslösen (so macht es kvb-rad-analyse).
+  schedule:
+    - cron: "6,16,26,36,46,56 * * * *"
+  workflow_dispatch:
+
+# Läufe dürfen sich nicht überholen, sonst fehlen Zeilen in den Logs.
+concurrency:
+  group: parkhaus-data
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+
+      - uses: astral-sh/setup-uv@v10.4.2
+        with:
+          enable-cache: true
+
+      - name: Install dependencies
+        run: uv sync --locked
+
+      - name: Collect
+        run: uv run --frozen koeln-parkhaus collect
+
+      - name: Report
+        run: uv run --frozen koeln-parkhaus report
+
+      # Die Grafiken liegen nicht auf main, sondern als ein einzelner Commit im Branch images, der bei jedem
+      # Lauf ersetzt wird. Die README verlinkt diesen Commit per SHA: Solche URLs ändern sich nie, GitHubs
+      # CDN kann also weder eine veraltete Grafik noch ein 404 ausliefern. main wächst nicht mit den SVGs.
+      - name: Publish images
+        id: images
+        env:
+          TOKEN: ${{ github.token }}
+        run: |
+          dir=$(mktemp -d)
+          mkdir -p "$dir/docs/images"
+          cp docs/images/*.svg "$dir/docs/images/"
+          cd "$dir"
+          git init -q -b images
+          git add docs/images
+          git -c user.name="github-actions[bot]" -c user.email="41898283+github-actions[bot]@users.noreply.github.com" \
+            commit -q -m "images: $(TZ=Europe/Berlin date '+%Y-%m-%d %H:%M')"
+          git push -q -f "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" images
+          echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+
+      - name: Pin README images
+        run: uv run --frozen koeln-parkhaus pin-images "${{ steps.images.outputs.sha }}"
+
+      - name: Commit and push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add README.md data
+          if git diff --cached --quiet; then
+            echo "Nothing changed."
+            exit 0
+          fi
+          git commit -q -m "data: $(TZ=Europe/Berlin date '+%Y-%m-%d %H:%M')"
+          for i in 1 2 3; do
+            git pull --rebase --quiet origin main && git push --quiet origin HEAD:main && exit 0
+            sleep $((i * 5))
+          done
+          echo "::error::Push failed after three attempts."
+          exit 1
+
+      # Ganz am Ende, damit auch ein schlechter Abruf gespeichert ist: Der Lauf schlägt fehl (und GitHub
+      # benachrichtigt), wenn kein einziges Parkhaus eine aktuelle Meldung hat.
+      - name: Check feed health
+        run: uv run --frozen koeln-parkhaus health
