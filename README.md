@@ -1,7 +1,7 @@
 # Parkhaus-Belegung · Köln
 
 <!-- generated:lastrun -->
-<p align="center"><img src="https://img.shields.io/badge/Stand-20.%20Dezember%202026%2C%2010%3A01%20Uhr-E2001A?style=for-the-badge&labelColor=111111" alt="Stand: 20. Dezember 2026, 10:01 Uhr"> <img src="https://img.shields.io/badge/Innenstadt%20belegt-37%20%25-333333?style=for-the-badge&labelColor=111111" alt="Innenstadt belegt: 37 %"> <img src="https://img.shields.io/badge/Freie%20Pl%C3%A4tze-3.718-333333?style=for-the-badge&labelColor=111111" alt="Freie Plätze: 3.718"></p>
+<p align="center"><img src="https://img.shields.io/badge/Stand-20.%20Dezember%202026%2C%2010%3A11%20Uhr-E2001A?style=for-the-badge&labelColor=111111" alt="Stand: 20. Dezember 2026, 10:11 Uhr"> <img src="https://img.shields.io/badge/Innenstadt%20belegt-37%20%25-333333?style=for-the-badge&labelColor=111111" alt="Innenstadt belegt: 37 %"> <img src="https://img.shields.io/badge/Freie%20Pl%C3%A4tze-3.695-333333?style=for-the-badge&labelColor=111111" alt="Freie Plätze: 3.695"></p>
 <!-- /generated:lastrun -->
 
 Ein offenes Datenprodukt zu den **Parkhäusern in Köln**. Das Parkleitsystem zeigt, wie viele Plätze *jetzt*
@@ -18,7 +18,7 @@ Seite neu.
 ## Auf einen Blick
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/mobil-koeln/koeln-parkhaus-belegung/72f29839a60d18546ce6628b9bc659fc072fa30c/docs/images/auf-einen-blick.svg" width="800"
+  <img src="https://raw.githubusercontent.com/mobil-koeln/koeln-parkhaus-belegung/88bc21ffd5c6c6d89e5dce64c62648d01a49aad0/docs/images/auf-einen-blick.svg" width="800"
        alt="Übersichtskarte: Auslastung der Innenstadt-Parkhäuser, freie Plätze, Zahl der vollen Parkhäuser und Zahl der Parkhäuser mit brauchbarer Meldung">
 </p>
 
@@ -29,7 +29,7 @@ Seite neu.
 | Kennzahl | Wert |
 | :--- | ---: |
 | Auslastung Innenstadt | 37 % |
-| Freie Plätze Innenstadt | 3.718 von 5.858 |
+| Freie Plätze Innenstadt | 3.695 von 5.858 |
 | Volle Parkhäuser Innenstadt (unter 5 % frei) | 0 von 16 |
 | Parkhäuser und Parkplätze im Feed | 41 |
 | … davon mit brauchbarer Meldung | 19 |
@@ -38,7 +38,7 @@ Seite neu.
 | … davon melden leer (mindestens 98 % frei) | 4 |
 | … davon ohne Daten | 1 |
 | … davon Zähler hängt seit mindestens 24 Stunden | 6 |
-| Abrufe seit Beginn (17. Dezember 2026) | 379 |
+| Abrufe seit Beginn (17. Dezember 2026) | 380 |
 <!-- /generated:kennzahlen -->
 
 </details>
@@ -46,7 +46,7 @@ Seite neu.
 ## Wo ist noch Platz?
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/mobil-koeln/koeln-parkhaus-belegung/72f29839a60d18546ce6628b9bc659fc072fa30c/docs/images/karte.svg" width="800"
+  <img src="https://raw.githubusercontent.com/mobil-koeln/koeln-parkhaus-belegung/88bc21ffd5c6c6d89e5dce64c62648d01a49aad0/docs/images/karte.svg" width="800"
        alt="Karte der Kölner Innenstadt mit nummerierten Parkhäusern, eingefärbt von Dunkelgrau (leer) bis Rot (voll), daneben freie Plätze und Auslastung je Parkhaus">
 </p>
 
@@ -56,25 +56,25 @@ Seite neu.
 <!-- generated:parkhaeuser -->
 | Parkhaus | Stadtteil | frei | Plätze | belegt | Tendenz | Hinweis |
 | :--- | :--- | ---: | ---: | ---: | :--- | :--- |
-| Am Dom | Altstadt/Nord | 82 | 220 | 63 % | gleich |  |
-| Maritim | Altstadt/Nord | 226 | 600 | 62 % | gleich |  |
+| Am Dom | Altstadt/Nord | 74 | 220 | 66 % | gleich |  |
+| Maritim | Altstadt/Nord | 225 | 600 | 62 % | voller |  |
 | Bazaar de Cologne | Altstadt/Nord | 121 | 254 | 52 % | gleich |  |
-| Brückenstraße | Altstadt/Nord | 357 | 720 | 50 % | gleich |  |
+| Brückenstraße | Altstadt/Nord | 357 | 720 | 50 % | voller |  |
 | Groß Sankt Martin | Altstadt/Nord | 38 | 76 | 50 % | gleich |  |
-| Rudolfplatz | Neustadt/Süd | 209 | 405 | 48 % | voller |  |
-| LANXESS arena P2 | Deutz | 83 | 140 | 41 % | gleich |  |
-| Philharmonie | Altstadt/Nord | 166 | 279 | 41 % | voller |  |
-| Am Friesenplatz (Alte Wallgasse) | Altstadt/Nord | 169 | 260 | 35 % | gleich |  |
+| Rudolfplatz | Neustadt/Süd | 210 | 405 | 48 % | gleich |  |
+| Philharmonie | Altstadt/Nord | 154 | 279 | 45 % | voller |  |
+| LANXESS arena P2 | Deutz | 83 | 140 | 41 % | – |  |
+| Am Friesenplatz (Alte Wallgasse) | Altstadt/Nord | 168 | 260 | 35 % | gleich |  |
 | Maastrichter Straße | Neustadt/Nord | 454 | 680 | 33 % | gleich |  |
-| Quincy | Altstadt/Nord | 363 | 526 | 31 % | gleich |  |
-| REWE | Altstadt/Nord | 153 | 213 | 28 % | gleich |  |
-| LANXESS arena P1 | Deutz | 1.247 | 1.700 | 27 % | gleich |  |
-| An Farina | Altstadt/Nord | 129 | 160 | 19 % | voller |  |
-| Kaiser-Wilhelm-Ring | Neustadt/Nord | 454 | 550 | 17 % | gleich |  |
+| Quincy | Altstadt/Nord | 361 | 526 | 31 % | gleich |  |
+| REWE | Altstadt/Nord | 155 | 213 | 27 % | gleich |  |
+| LANXESS arena P1 | Deutz | 1.246 | 1.700 | 27 % | gleich |  |
+| An Farina | Altstadt/Nord | 128 | 160 | 20 % | voller |  |
+| Kaiser-Wilhelm-Ring | Neustadt/Nord | 456 | 550 | 17 % | gleich |  |
 | Lungengasse | Altstadt/Süd | 208 | 250 | 17 % | gleich |  |
-| Am Neumarkt | Altstadt/Süd | 177 | 200 | 12 % | gleich |  |
-| Wolfsstraße | Altstadt/Nord | 412 | 465 | 11 % | voller |  |
-| Köln Arcaden | Kalk | 1.616 | 1.810 | 11 % | gleich |  |
+| Am Neumarkt | Altstadt/Süd | 175 | 200 | 12 % | gleich |  |
+| Wolfsstraße | Altstadt/Nord | 411 | 465 | 12 % | voller |  |
+| Köln Arcaden | Kalk | 1.612 | 1.810 | 11 % | gleich |  |
 | Altstadt-Nord/Hbf | Altstadt/Nord | – | 550 | – | – | Meldung veraltet |
 | Am Gürzenich | Altstadt/Nord | – | 300 | – | – | Zähler hängt |
 | Galeria Karstadt Kaufhof | Altstadt/Nord | – | 1.260 | – | – | geschlossen |
@@ -104,7 +104,7 @@ Seite neu.
 ## Wann wird es voll?
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/mobil-koeln/koeln-parkhaus-belegung/72f29839a60d18546ce6628b9bc659fc072fa30c/docs/images/stunden.svg" width="800"
+  <img src="https://raw.githubusercontent.com/mobil-koeln/koeln-parkhaus-belegung/88bc21ffd5c6c6d89e5dce64c62648d01a49aad0/docs/images/stunden.svg" width="800"
        alt="Zwei Balkendiagramme auf einer gemeinsamen Stundenachse: Auslastung und Zahl der vollen Parkhäuser je Stunde heute, mit dem Durchschnitt der Vortage als helle Marke">
 </p>
 
@@ -143,12 +143,12 @@ Seite neu.
 </details>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/mobil-koeln/koeln-parkhaus-belegung/72f29839a60d18546ce6628b9bc659fc072fa30c/docs/images/woche.svg" width="800"
+  <img src="https://raw.githubusercontent.com/mobil-koeln/koeln-parkhaus-belegung/88bc21ffd5c6c6d89e5dce64c62648d01a49aad0/docs/images/woche.svg" width="800"
        alt="Heatmap der durchschnittlichen Auslastung je Wochentag und Stunde für die Innenstadt">
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/mobil-koeln/koeln-parkhaus-belegung/72f29839a60d18546ce6628b9bc659fc072fa30c/docs/images/woche-je-parkhaus.svg" width="800"
+  <img src="https://raw.githubusercontent.com/mobil-koeln/koeln-parkhaus-belegung/88bc21ffd5c6c6d89e5dce64c62648d01a49aad0/docs/images/woche-je-parkhaus.svg" width="800"
        alt="Kleine Heatmaps der durchschnittlichen Auslastung je Wochentag und Stunde, eine je Parkhaus">
 </p>
 
@@ -179,7 +179,7 @@ Tagen voll, im Median zum ersten Mal um 13:20 Uhr. Gezählt wird ab 6 Uhr.
 ## Was machen Ereignisse aus?
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/mobil-koeln/koeln-parkhaus-belegung/72f29839a60d18546ce6628b9bc659fc072fa30c/docs/images/ereignis.svg" width="800"
+  <img src="https://raw.githubusercontent.com/mobil-koeln/koeln-parkhaus-belegung/88bc21ffd5c6c6d89e5dce64c62648d01a49aad0/docs/images/ereignis.svg" width="800"
        alt="Liniendiagramm: Auslastung je Stunde an Tagen mit einem Ereignis wie dem Weihnachtsmarkt gegen gleiche Wochentage ohne dieses Ereignis">
 </p>
 
@@ -216,14 +216,14 @@ Stadion dessen Parkplätze, sonst die Innenstadt.
 ## Verlauf
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/mobil-koeln/koeln-parkhaus-belegung/72f29839a60d18546ce6628b9bc659fc072fa30c/docs/images/verlauf.svg" width="800"
+  <img src="https://raw.githubusercontent.com/mobil-koeln/koeln-parkhaus-belegung/88bc21ffd5c6c6d89e5dce64c62648d01a49aad0/docs/images/verlauf.svg" width="800"
        alt="Balkendiagramm: höchste Auslastung der Innenstadt-Parkhäuser je Tag">
 </p>
 
 <!-- generated:verlauf -->
 | Tag | Ø belegt | Spitze | vollste Stunde | volle Parkhäuser (max.) | Abrufe |
 | :--- | ---: | ---: | ---: | ---: | ---: |
-| So 20.12. | 41 % | 58 % | 0–1 Uhr | 1 | 63 |
+| So 20.12. | 41 % | 58 % | 0–1 Uhr | 1 | 64 |
 | Sa 19.12. | 53 % | 79 % | 20–21 Uhr | 12 | 146 |
 | Fr 18.12. | 52 % | 77 % | 19–20 Uhr | 8 | 147 |
 | Do 17.12. | 57 % | 71 % | 20–21 Uhr | 0 | 23 |
