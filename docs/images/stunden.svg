@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="404" viewBox="0 0 800 404" role="img" aria-label="Wann wird es voll: Auslastung 52 %, Volle Parkhäuser 3">
+<rect x="0.5" y="0.5" width="799" height="403" rx="14" fill="#161B22" stroke="#30363D"/>
+<rect x="24" y="21" width="4" height="17" rx="2" fill="#E2001A"/>
+<text x="36.0" y="35.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="start" letter-spacing="1.4">WANN WIRD ES VOLL</text>
+<text x="776.0" y="35.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#9AA4B2" text-anchor="end" letter-spacing="1.1">STAND 26. DEZ 2026 · 17:51 UHR</text>
+<text x="24.0" y="90.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#9AA4B2" text-anchor="start" letter-spacing="1.1">AUSLASTUNG</text>
+<text x="24.0" y="130.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="800" fill="#FFFFFF" text-anchor="start" letter-spacing="0.0">52 %</text>
+<text x="24.0" y="151.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#9AA4B2" text-anchor="start" letter-spacing="0.0">Spitze heute · 17–18 Uhr</text>
+<text x="24.0" y="172.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#C9D1D9" text-anchor="start" letter-spacing="0.0">Vortage: 63 % um 18 Uhr</text>
+<line x1="286" x2="776" y1="184.0" y2="184.0" stroke="#2A3038" stroke-width="1"/>
+<text x="278.0" y="188.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#9AA4B2" text-anchor="end" letter-spacing="0.0">0 %</text>
+<line x1="286" x2="776" y1="132.0" y2="132.0" stroke="#2A3038" stroke-width="1"/>
+<text x="278.0" y="136.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#9AA4B2" text-anchor="end" letter-spacing="0.0">50 %</text>
+<line x1="286" x2="776" y1="80.0" y2="80.0" stroke="#2A3038" stroke-width="1"/>
+<text x="278.0" y="84.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#9AA4B2" text-anchor="end" letter-spacing="0.0">100 %</text>
+<path d="M288.0,184.0V159.7Q288.0,157.2 290.5,157.2H301.9Q304.4,157.2 304.4,159.7V184.0Z" fill="#E2001A"/>
+<line x1="287.0" x2="305.4" y1="142.3" y2="142.3" stroke="#AEB7C2" stroke-width="2" stroke-linecap="round"/>
+<path d="M308.4,184.0V160.5Q308.4,158.0 310.9,158.0H322.3Q324.8,158.0 324.8,160.5V184.0Z" fill="#E2001A"/>
+<line x1="307.4" x2="325.8" y1="144.1" y2="144.1" stroke="#AEB7C2" stroke-width="2" stroke-linecap="round"/>
+<path d="M328.8,184.0V160.7Q328.8,158.2 331.3,158.2H342.8Q345.2,158.2 345.2,160.7V184.0Z" fill="#E2001A"/>
+<line x1="327.8" x2="346.2" y1="146.7" y2="146.7" stroke="#AEB7C2" stroke-width="2" stroke-linecap="round"/>
+<path d="M349.2,184.0V162.1Q349.2,159.6 351.8,159.6H363.2Q365.7,159.6 365.7,162.1V184.0Z" fill="#E2001A"/>
+<line x1="348.2" x2="366.7" y1="148.1" y2="148.1" stroke="#AEB7C2" stroke-width="2" stroke-linecap="round"/>
+<path d="M369.7,184.0V164.6Q369.7,162.1 372.2,162.1H383.6Q386.1,162.1 386.1,164.6V184.0Z" fill="#E2001A"/>
+<line x1="368.7" x2="387.1" y1="149.0" y2="149.0" stroke="#AEB7C2" stroke-width="2" stroke-linecap="round"/>
+<path d="M390.1,184.0V165.1Q390.1,162.6 392.6,162.6H404.0Q406.5,162.6 406.5,165.1V184.0Z" fill="#E2001A"/>
+<line x1="389.1" x2="407.5" y1="149.5" y2="149.5" stroke="#AEB7C2" stroke-width="2" stroke-linecap="round"/>
+<path d="M410.5,184.0V166.0Q410.5,163.5 413.0,163.5H424.4Q426.9,163.5 426.9,166.0V184.0Z" fill="#E2001A"/>
+<line x1="409.5" x2="427.9" y1="151.5" y2="151.5" stroke="#AEB7C2" stroke-width="2" stroke-linecap="round"/>
+<path d="M430.9,184.0V166.0Q430.9,163.5 433.4,163.5H444.8Q447.3,163.5 447.3,166.0V184.0Z" fill="#E2001A"/>
+<line x1="429.9" x2="448.3" y1="153.2" y2="153.2" stroke="#AEB7C2" stroke-width="2" stroke-linecap="round"/>
+<path d="M451.3,184.0V164.2Q451.3,161.7 453.8,161.7H465.3Q467.8,161.7 467.8,164.2V184.0Z" fill="#E2001A"/>
+<line x1="450.3" x2="468.8" y1="151.2" y2="151.2" stroke="#AEB7C2" stroke-width="2" stroke-linecap="round"/>
+<path d="M471.8,184.0V162.8Q471.8,160.3 474.2,160.3H485.7Q488.2,160.3 488.2,162.8V184.0Z" fill="#E2001A"/>
+<line x1="470.8" x2="489.2" y1="147.2" y2="147.2" stroke="#AEB7C2" stroke-width="2" stroke-linecap="round"/>
+<path d="M492.2,184.0V162.6Q492.2,160.1 494.7,160.1H506.1Q508.6,160.1 508.6,162.6V184.0Z" fill="#E2001A"/>
+<line x1="491.2" x2="509.6" y1="141.8" y2="141.8" stroke="#AEB7C2" stroke-width="2" stroke-linecap="round"/>
+<path d="M512.6,184.0V159.7Q512.6,157.2 515.1,157.2H526.5Q529.0,157.2 529.0,159.7V184.0Z" fill="#E2001A"/>
+<line x1="511.6" x2="530.0" y1="134.1" y2="134.1" stroke="#AEB7C2" stroke-width="2" stroke-linecap="round"/>
+<path d="M533.0,184.0V155.1Q533.0,152.6 535.5,152.6H546.9Q549.4,152.6 549.4,155.1V184.0Z" fill="#E2001A"/>
+<line x1="532.0" x2="550.4" y1="129.8" y2="129.8" stroke="#AEB7C2" stroke-width="2" stroke-linecap="round"/>
+<path d="M553.4,184.0V150.7Q553.4,148.2 555.9,148.2H567.3Q569.8,148.2 569.8,150.7V184.0Z" fill="#E2001A"/>
+<line x1="552.4" x2="570.8" y1="126.4" y2="126.4" stroke="#AEB7C2" stroke-width="2" stroke-linecap="round"/>
+<path d="M573.8,184.0V143.7Q573.8,141.2 576.3,141.2H587.8Q590.2,141.2 590.2,143.7V184.0Z" fill="#E2001A"/>
+<line x1="572.8" x2="591.2" y1="124.9" y2="124.9" stroke="#AEB7C2" stroke-width="2" stroke-linecap="round"/>
+<path d="M594.2,184.0V137.3Q594.2,134.8 596.8,134.8H608.2Q610.7,134.8 610.7,137.3V184.0Z" fill="#E2001A"/>
+<line x1="593.2" x2="611.7" y1="124.5" y2="124.5" stroke="#AEB7C2" stroke-width="2" stroke-linecap="round"/>
+<path d="M614.7,184.0V133.9Q614.7,131.4 617.2,131.4H628.6Q631.1,131.4 631.1,133.9V184.0Z" fill="#E2001A"/>
+<line x1="613.7" x2="632.1" y1="119.7" y2="119.7" stroke="#AEB7C2" stroke-width="2" stroke-linecap="round"/>
+<path d="M635.1,184.0V132.4Q635.1,129.9 637.6,129.9H649.0Q651.5,129.9 651.5,132.4V184.0Z" fill="#E2001A"/>
+<line x1="634.1" x2="652.5" y1="118.6" y2="118.6" stroke="#AEB7C2" stroke-width="2" stroke-linecap="round"/>
+<line x1="654.5" x2="672.9" y1="118.2" y2="118.2" stroke="#AEB7C2" stroke-width="2" stroke-linecap="round"/>
+<line x1="674.9" x2="693.3" y1="119.5" y2="119.5" stroke="#AEB7C2" stroke-width="2" stroke-linecap="round"/>
+<line x1="695.3" x2="713.8" y1="122.0" y2="122.0" stroke="#AEB7C2" stroke-width="2" stroke-linecap="round"/>
+<line x1="715.8" x2="734.2" y1="130.1" y2="130.1" stroke="#AEB7C2" stroke-width="2" stroke-linecap="round"/>
+<line x1="736.2" x2="754.6" y1="135.5" y2="135.5" stroke="#AEB7C2" stroke-width="2" stroke-linecap="round"/>
+<line x1="756.6" x2="775.0" y1="142.2" y2="142.2" stroke="#AEB7C2" stroke-width="2" stroke-linecap="round"/>
+<line x1="24" x2="776" y1="200.0" y2="200.0" stroke="#2A3038"/>
+<text x="24.0" y="232.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#9AA4B2" text-anchor="start" letter-spacing="1.1">VOLLE PARKHÄUSER</text>
+<text x="24.0" y="272.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="800" fill="#FFFFFF" text-anchor="start" letter-spacing="0.0">3</text>
+<text x="24.0" y="293.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#9AA4B2" text-anchor="start" letter-spacing="0.0">höchstens gleichzeitig heute</text>
+<text x="24.0" y="314.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#C9D1D9" text-anchor="start" letter-spacing="0.0">Vortage: Ø 5,7 zur vollsten Stunde</text>
+<line x1="286" x2="776" y1="326.0" y2="326.0" stroke="#2A3038" stroke-width="1"/>
+<text x="278.0" y="330.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#9AA4B2" text-anchor="end" letter-spacing="0.0">0</text>
+<line x1="286" x2="776" y1="274.0" y2="274.0" stroke="#2A3038" stroke-width="1"/>
+<text x="278.0" y="278.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#9AA4B2" text-anchor="end" letter-spacing="0.0">5</text>
+<line x1="286" x2="776" y1="222.0" y2="222.0" stroke="#2A3038" stroke-width="1"/>
+<text x="278.0" y="226.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#9AA4B2" text-anchor="end" letter-spacing="0.0">10</text>
+<line x1="287.0" x2="305.4" y1="324.8" y2="324.8" stroke="#AEB7C2" stroke-width="2" stroke-linecap="round"/>
+<line x1="307.4" x2="325.8" y1="324.5" y2="324.5" stroke="#AEB7C2" stroke-width="2" stroke-linecap="round"/>
+<line x1="327.8" x2="346.2" y1="324.8" y2="324.8" stroke="#AEB7C2" stroke-width="2" stroke-linecap="round"/>
+<line x1="348.2" x2="366.7" y1="324.8" y2="324.8" stroke="#AEB7C2" stroke-width="2" stroke-linecap="round"/>
+<line x1="368.7" x2="387.1" y1="324.7" y2="324.7" stroke="#AEB7C2" stroke-width="2" stroke-linecap="round"/>
+<line x1="389.1" x2="407.5" y1="324.9" y2="324.9" stroke="#AEB7C2" stroke-width="2" stroke-linecap="round"/>
+<line x1="491.2" x2="509.6" y1="322.0" y2="322.0" stroke="#AEB7C2" stroke-width="2" stroke-linecap="round"/>
+<path d="M512.6,326.0V323.3Q512.6,320.8 515.1,320.8H526.5Q529.0,320.8 529.0,323.3V326.0Z" fill="#E2001A"/>
+<line x1="511.6" x2="530.0" y1="302.8" y2="302.8" stroke="#AEB7C2" stroke-width="2" stroke-linecap="round"/>
+<path d="M533.0,326.0V314.6Q533.0,312.1 535.5,312.1H546.9Q549.4,312.1 549.4,314.6V326.0Z" fill="#E2001A"/>
+<line x1="532.0" x2="550.4" y1="289.7" y2="289.7" stroke="#AEB7C2" stroke-width="2" stroke-linecap="round"/>
+<path d="M553.4,326.0V307.7Q553.4,305.2 555.9,305.2H567.3Q569.8,305.2 569.8,307.7V326.0Z" fill="#E2001A"/>
+<line x1="552.4" x2="570.8" y1="279.8" y2="279.8" stroke="#AEB7C2" stroke-width="2" stroke-linecap="round"/>
+<path d="M573.8,326.0V300.3Q573.8,297.8 576.3,297.8H587.8Q590.2,297.8 590.2,300.3V326.0Z" fill="#E2001A"/>
+<line x1="572.8" x2="591.2" y1="273.6" y2="273.6" stroke="#AEB7C2" stroke-width="2" stroke-linecap="round"/>
+<path d="M594.2,326.0V297.3Q594.2,294.8 596.8,294.8H608.2Q610.7,294.8 610.7,297.3V326.0Z" fill="#E2001A"/>
+<line x1="593.2" x2="611.7" y1="270.5" y2="270.5" stroke="#AEB7C2" stroke-width="2" stroke-linecap="round"/>
+<path d="M614.7,326.0V307.7Q614.7,305.2 617.2,305.2H628.6Q631.1,305.2 631.1,307.7V326.0Z" fill="#E2001A"/>
+<line x1="613.7" x2="632.1" y1="266.7" y2="266.7" stroke="#AEB7C2" stroke-width="2" stroke-linecap="round"/>
+<path d="M635.1,326.0V304.2Q635.1,301.7 637.6,301.7H649.0Q651.5,301.7 651.5,304.2V326.0Z" fill="#E2001A"/>
+<line x1="634.1" x2="652.5" y1="269.3" y2="269.3" stroke="#AEB7C2" stroke-width="2" stroke-linecap="round"/>
+<line x1="654.5" x2="672.9" y1="271.8" y2="271.8" stroke="#AEB7C2" stroke-width="2" stroke-linecap="round"/>
+<line x1="674.9" x2="693.3" y1="282.9" y2="282.9" stroke="#AEB7C2" stroke-width="2" stroke-linecap="round"/>
+<line x1="695.3" x2="713.8" y1="305.8" y2="305.8" stroke="#AEB7C2" stroke-width="2" stroke-linecap="round"/>
+<line x1="715.8" x2="734.2" y1="318.6" y2="318.6" stroke="#AEB7C2" stroke-width="2" stroke-linecap="round"/>
+<line x1="736.2" x2="754.6" y1="321.9" y2="321.9" stroke="#AEB7C2" stroke-width="2" stroke-linecap="round"/>
+<line x1="756.6" x2="775.0" y1="324.5" y2="324.5" stroke="#AEB7C2" stroke-width="2" stroke-linecap="round"/>
+<text x="296.2" y="344.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#9AA4B2" text-anchor="middle" letter-spacing="0.0">0</text>
+<text x="357.5" y="344.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#9AA4B2" text-anchor="middle" letter-spacing="0.0">3</text>
+<text x="418.7" y="344.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#9AA4B2" text-anchor="middle" letter-spacing="0.0">6</text>
+<text x="480.0" y="344.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#9AA4B2" text-anchor="middle" letter-spacing="0.0">9</text>
+<text x="541.2" y="344.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#9AA4B2" text-anchor="middle" letter-spacing="0.0">12</text>
+<text x="602.5" y="344.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#9AA4B2" text-anchor="middle" letter-spacing="0.0">15</text>
+<text x="663.7" y="344.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#9AA4B2" text-anchor="middle" letter-spacing="0.0">18</text>
+<text x="725.0" y="344.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#9AA4B2" text-anchor="middle" letter-spacing="0.0">21</text>
+<text x="776.0" y="344.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#6E7681" text-anchor="end" letter-spacing="0.0">Uhr</text>
+<rect x="24" y="375" width="10" height="10" rx="2" fill="#E2001A"/>
+<text x="40.0" y="384.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#C9D1D9" text-anchor="start" letter-spacing="0.0">heute</text>
+<line x1="92" x2="106" y1="380" y2="380" stroke="#AEB7C2" stroke-width="2" stroke-linecap="round"/>
+<text x="112.0" y="384.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#C9D1D9" text-anchor="start" letter-spacing="0.0">Ø 9 Tage</text>
+<text x="776.0" y="384.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#6E7681" text-anchor="end" letter-spacing="0.0">Innenstadt; voll = weniger als 5 % frei</text>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="236" viewBox="0 0 800 236" role="img" aria-label="Parkhäuser Köln auf einen Blick: belegt 51 %, Plätze frei 2.626, Parkhäusern voll 1 von 15, mit brauchbarer Meldung 15 von 29">
+<rect x="0.5" y="0.5" width="799" height="235" rx="14" fill="#161B22" stroke="#30363D"/>
+<rect x="24" y="21" width="4" height="17" rx="2" fill="#E2001A"/>
+<text x="36.0" y="35.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="start" letter-spacing="1.4">PARKHÄUSER · KÖLNER INNENSTADT</text>
+<text x="776.0" y="35.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#9AA4B2" text-anchor="end" letter-spacing="1.1">STAND 26. DEZ 2026 · 17:51 UHR</text>
+<text x="24.0" y="90.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="34" font-weight="800" fill="#FFFFFF" text-anchor="start" letter-spacing="0.0">51 %</text>
+<text x="24.0" y="110.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#9AA4B2" text-anchor="start" letter-spacing="0.0">belegt</text>
+<text x="212.0" y="90.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="34" font-weight="800" fill="#FFFFFF" text-anchor="start" letter-spacing="0.0">2.626</text>
+<text x="212.0" y="110.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#9AA4B2" text-anchor="start" letter-spacing="0.0">Plätze frei</text>
+<line x1="194.0" x2="194.0" y1="60" y2="114" stroke="#2A3038"/>
+<text x="400.0" y="90.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="34" font-weight="800" fill="#FFFFFF" text-anchor="start" letter-spacing="0.0">1 von 15</text>
+<text x="400.0" y="110.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#9AA4B2" text-anchor="start" letter-spacing="0.0">Parkhäusern voll</text>
+<line x1="382.0" x2="382.0" y1="60" y2="114" stroke="#2A3038"/>
+<text x="588.0" y="90.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="34" font-weight="800" fill="#FFFFFF" text-anchor="start" letter-spacing="0.0">15 von 29</text>
+<text x="588.0" y="110.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#9AA4B2" text-anchor="start" letter-spacing="0.0">mit brauchbarer Meldung</text>
+<line x1="570.0" x2="570.0" y1="60" y2="114" stroke="#2A3038"/>
+<clipPath id="streifen"><rect x="24" y="138" width="752" height="30" rx="7"/></clipPath>
+<g clip-path="url(#streifen)">
+<rect x="24.0" y="138" width="381.7" height="30" fill="#E2001A"/>
+<rect x="408.7" y="138" width="367.3" height="30" fill="#C9D1D9"/>
+</g>
+<text x="214.9" y="158.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#FFFFFF" text-anchor="middle" letter-spacing="0.0">belegt 2.729</text>
+<text x="592.4" y="158.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#161B22" text-anchor="middle" letter-spacing="0.0">frei 2.626</text>
+<text x="24.0" y="212.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#C9D1D9" text-anchor="start" letter-spacing="0.0">Am meisten Platz: Wolfsstraße (397 frei)</text>
+<text x="776.0" y="212.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#9AA4B2" text-anchor="end" letter-spacing="0.0">voll = weniger als 5 % frei</text>
+</svg>
