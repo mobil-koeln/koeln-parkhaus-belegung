@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="304" viewBox="0 0 800 304" role="img" aria-label="Tagesspitzen der Auslastung an 17 Tagen">
+<rect x="0.5" y="0.5" width="799" height="303" rx="14" fill="#161B22" stroke="#30363D"/>
+<rect x="24" y="21" width="4" height="17" rx="2" fill="#E2001A"/>
+<text x="36.0" y="35.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="start" letter-spacing="1.4">TAGESSPITZEN</text>
+<text x="776.0" y="35.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#9AA4B2" text-anchor="end" letter-spacing="1.1">2. JAN 2027 · 20:41 UHR</text>
+<text x="24.0" y="84.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="32" font-weight="800" fill="#FFFFFF" text-anchor="start" letter-spacing="0.0">67 %</text>
+<text x="24.0" y="104.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#9AA4B2" text-anchor="start" letter-spacing="0.0">Ø Tagesspitze an 17 Tagen</text>
+<text x="300.0" y="84.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="32" font-weight="800" fill="#FFFFFF" text-anchor="start" letter-spacing="0.0">45 %</text>
+<text x="300.0" y="104.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#9AA4B2" text-anchor="start" letter-spacing="0.0">Ø Auslastung</text>
+<text x="776.0" y="84.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="800" fill="#C9D1D9" text-anchor="end" letter-spacing="0.0">Di 29.12.</text>
+<text x="776.0" y="104.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#9AA4B2" text-anchor="end" letter-spacing="0.0">vollster Tag · 84 % um 16 Uhr</text>
+<line x1="60" x2="776" y1="246.0" y2="246.0" stroke="#2A3038" stroke-width="1"/>
+<text x="52.0" y="250.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#9AA4B2" text-anchor="end" letter-spacing="0.0">0 %</text>
+<line x1="60" x2="776" y1="192.0" y2="192.0" stroke="#2A3038" stroke-width="1"/>
+<text x="52.0" y="196.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#9AA4B2" text-anchor="end" letter-spacing="0.0">50 %</text>
+<line x1="60" x2="776" y1="138.0" y2="138.0" stroke="#2A3038" stroke-width="1"/>
+<text x="52.0" y="142.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#9AA4B2" text-anchor="end" letter-spacing="0.0">100 %</text>
+<path d="M61.5,246.0V172.2Q61.5,169.7 64.0,169.7H98.1Q100.6,169.7 100.6,172.2V246.0Z" fill="#B3172B"/>
+<text x="81.1" y="263.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#9AA4B2" text-anchor="middle" letter-spacing="0.0">17.12.</text>
+<path d="M103.6,246.0V165.0Q103.6,162.5 106.1,162.5H140.2Q142.7,162.5 142.7,165.0V246.0Z" fill="#B3172B"/>
+<path d="M145.7,246.0V163.3Q145.7,160.8 148.2,160.8H182.4Q184.9,160.8 184.9,163.3V246.0Z" fill="#B3172B"/>
+<text x="165.3" y="263.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#9AA4B2" text-anchor="middle" letter-spacing="0.0">19.12.</text>
+<path d="M187.9,246.0V168.3Q187.9,165.8 190.4,165.8H224.5Q227.0,165.8 227.0,168.3V246.0Z" fill="#B3172B"/>
+<path d="M230.0,246.0V162.5Q230.0,160.0 232.5,160.0H266.6Q269.1,160.0 269.1,162.5V246.0Z" fill="#B3172B"/>
+<text x="249.5" y="263.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#9AA4B2" text-anchor="middle" letter-spacing="0.0">21.12.</text>
+<path d="M272.1,246.0V160.8Q272.1,158.3 274.6,158.3H308.7Q311.2,158.3 311.2,160.8V246.0Z" fill="#B3172B"/>
+<path d="M314.2,246.0V177.2Q314.2,174.7 316.7,174.7H350.8Q353.3,174.7 353.3,177.2V246.0Z" fill="#B3172B"/>
+<text x="333.8" y="263.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#9AA4B2" text-anchor="middle" letter-spacing="0.0">23.12.</text>
+<path d="M356.3,246.0V207.7Q356.3,205.2 358.8,205.2H392.9Q395.4,205.2 395.4,207.7V246.0Z" fill="#B3172B"/>
+<path d="M398.4,246.0V211.0Q398.4,208.5 400.9,208.5H435.1Q437.6,208.5 437.6,211.0V246.0Z" fill="#B3172B"/>
+<text x="418.0" y="263.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#9AA4B2" text-anchor="middle" letter-spacing="0.0">25.12.</text>
+<path d="M440.6,246.0V191.3Q440.6,188.8 443.1,188.8H477.2Q479.7,188.8 479.7,191.3V246.0Z" fill="#B3172B"/>
+<path d="M482.7,246.0V182.4Q482.7,179.9 485.2,179.9H519.3Q521.8,179.9 521.8,182.4V246.0Z" fill="#B3172B"/>
+<text x="502.2" y="263.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#9AA4B2" text-anchor="middle" letter-spacing="0.0">27.12.</text>
+<path d="M524.8,246.0V161.6Q524.8,159.1 527.3,159.1H561.4Q563.9,159.1 563.9,161.6V246.0Z" fill="#B3172B"/>
+<path d="M566.9,246.0V157.6Q566.9,155.1 569.4,155.1H603.5Q606.0,155.1 606.0,157.6V246.0Z" fill="#B3172B"/>
+<text x="586.5" y="263.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#9AA4B2" text-anchor="middle" letter-spacing="0.0">29.12.</text>
+<path d="M609.0,246.0V172.6Q609.0,170.1 611.5,170.1H645.6Q648.1,170.1 648.1,172.6V246.0Z" fill="#B3172B"/>
+<path d="M651.1,246.0V188.5Q651.1,186.0 653.6,186.0H687.8Q690.3,186.0 690.3,188.5V246.0Z" fill="#B3172B"/>
+<text x="670.7" y="263.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#9AA4B2" text-anchor="middle" letter-spacing="0.0">31.12.</text>
+<path d="M693.3,246.0V187.5Q693.3,185.0 695.8,185.0H729.9Q732.4,185.0 732.4,187.5V246.0Z" fill="#B3172B"/>
+<path d="M735.4,246.0V163.7Q735.4,161.2 737.9,161.2H772.0Q774.5,161.2 774.5,163.7V246.0Z" fill="#E2001A"/>
+<text x="754.9" y="263.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#9AA4B2" text-anchor="middle" letter-spacing="0.0">2.1.</text>
+<text x="24.0" y="290.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#6E7681" text-anchor="start" letter-spacing="0.0">Höchstens die letzten 90 Tage; der letzte Balken (hellrot) ist der laufende Tag.</text>
+</svg>
